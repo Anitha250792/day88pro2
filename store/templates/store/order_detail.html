@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}Order {{ order.order_id }}{% endblock %}
+
+{% block content %}
+<div class="card shadow-sm">
+  <div class="card-header">
+    <h4>Order Details</h4>
+  </div>
+  <div class="card-body">
+    <p><strong>Order ID:</strong> {{ order.order_id }}</p>
+    <p><strong>Customer Name:</strong> {{ order.user_name }}</p>
+    <p><strong>Email:</strong> {{ order.email }}</p>
+    <p><strong>Total Amount:</strong> {{ order.total_amount }}</p>
+    <p><strong>Placed At:</strong> {{ order.created_at|date:"Y-m-d H:i" }}</p>
+    
+    <a href="{% url 'order_list' %}" class="btn btn-secondary mt-3">Back to Orders</a>
+  </div>
+</div>
+{% endblock %}

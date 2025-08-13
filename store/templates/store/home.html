@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-5">
+    <h1 class="text-center">Welcome to Our E-Commerce Store</h1>
+    <p class="lead text-center">Shop with ease and get instant order confirmation!</p>
+    <div class="text-center mt-4">
+        <a href="{% url 'place_order' %}" class="btn btn-primary btn-lg me-3">Place Order</a>
+        <a href="{% url 'contact' %}" class="btn btn-outline-secondary btn-lg">Contact Us</a>
+    </div>
+</div>
+{% endblock %}

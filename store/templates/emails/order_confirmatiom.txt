@@ -1,0 +1,12 @@
+Dear {{ order.user_name }},
+
+Thank you for your order!
+
+Order ID: {{ order.order_id }}
+Total amount: {{ order.total_amount }}
+Placed at: {{ order.created_at|date:"Y-m-d H:i" }}
+
+We will notify you once your order is shipped.
+
+Regards,
+E-Commerce Demo Team
